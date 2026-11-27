@@ -322,7 +322,7 @@ void check_input() {
 int main(void) {
     init_ramdisk();
     cls();
-    print(" Loaded! Type commands below:", 0, 0, 0x0B);
+    print(" Welcome to PhononOS, type commands bellow:", 0, 0, 0x0B);
     print(">", 0, cy, 0x0f);
 
     while (1) {
