@@ -9,8 +9,12 @@ int b_idx = 0;
  * RAMDISK SYSTEM *
  *****************/
 
+//Keep in mind this OS runs on a ramdisk
+//enter max files
 #define MAX_FILES 8
+//enter desired max filename
 #define MAX_FILENAME 32
+//enter desired max file size
 #define MAX_FILE_SIZE 256
 
 typedef struct {
